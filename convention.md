@@ -1,4 +1,4 @@
-## java coding convention
+## Java Coding Convention
 
 - 기본적인 java coding convention은 구글 스타일을 따른다.
   - https://google.github.io/styleguide/javaguide.html
@@ -8,5 +8,5 @@
 
 
 
-## commit message convention
+## Commit Message Convention
 
